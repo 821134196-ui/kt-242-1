@@ -1,0 +1,35 @@
+.container {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  overflow: auto;
+}
+
+.pre {
+  margin: 0;
+  font-family: 'Fira Code', Consolas, 'Microsoft YaHei', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+.line {
+  display: flex;
+  min-height: 1.6em;
+}
+
+.lineNo {
+  display: inline-block;
+  width: 40px;
+  padding-right: 12px;
+  text-align: right;
+  color: var(--text-muted);
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.lineContent {
+  flex: 1;
+  white-space: pre-wrap;
+  word-break: break-all;
+}

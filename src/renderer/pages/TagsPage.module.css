@@ -1,0 +1,113 @@
+.page {
+  height: 100%;
+  padding: 20px 24px;
+  overflow-y: auto;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.createRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 14px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  border-color: var(--accent-primary);
+}
+
+.createBtn {
+  padding: 10px 20px;
+  background: var(--accent-primary);
+  color: white;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.createBtn:hover {
+  background: #d63850;
+}
+
+.loading, .empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: var(--text-muted);
+}
+
+.tagGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.tagCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  transition: all 0.15s;
+}
+
+.tagCard:hover {
+  border-color: var(--border-light);
+}
+
+.tagHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tagColor {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.tagName {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.deleteBtn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  transition: all 0.15s;
+}
+
+.deleteBtn:hover {
+  color: var(--accent-primary);
+  background: rgba(233, 69, 96, 0.1);
+}
+
+.deleteBtn svg {
+  width: 16px;
+  height: 16px;
+}
